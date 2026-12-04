@@ -213,44 +213,22 @@ button {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 6px;
   flex: 0 0 auto;
+  padding: 3px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: #621d0e;
 }
 
 .brand-mark {
-  display: grid;
-  width: 44px;
-  height: 44px;
-  place-items: center;
-  border: 2px solid rgba(255, 255, 255, 0.42);
-  border-radius: 50% 50% 46% 54%;
-  color: var(--saffron);
-  font-family: "Fraunces", serif;
-  font-size: 1.55rem;
-  font-weight: 800;
-  transform: rotate(-4deg);
+  width: 46px;
+  height: auto;
 }
 
-.brand-copy {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-
-.brand-name {
-  font-family: "Fraunces", serif;
-  font-size: 1.28rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-}
-
-.brand-tag {
-  margin-top: 5px;
-  color: #b8e3a4;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+.brand-wordmark {
+  width: 150px;
+  height: auto;
 }
 
 .site-nav {
@@ -1034,10 +1012,6 @@ button {
   gap: 50px;
 }
 
-.footer-brand .brand {
-  color: var(--white);
-}
-
 .footer-brand p {
   max-width: 400px;
   margin: 20px 0 0;
@@ -1336,11 +1310,10 @@ button {
 
   .brand-mark {
     width: 40px;
-    height: 40px;
   }
 
-  .brand-name {
-    font-size: 1.12rem;
+  .brand-wordmark {
+    width: 130px;
   }
 
   .hero {
